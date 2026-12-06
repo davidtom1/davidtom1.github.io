@@ -180,18 +180,39 @@
       font-size: .85rem;
     }
 
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
+    
+    .skill-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  
+  .skill-group {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+  }
+  
+  .skill-group h3 {
+    margin: 0 0 14px;
+    font-size: 1rem;
+  }
+  
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+  
+  .skill {
+    background: #192a43;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 6px 11px;
+    font-size: .88rem;
+  }
 
-    .skill {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      padding: 8px 14px;
-    }
 
     footer {
       padding: 30px 0;
@@ -201,7 +222,7 @@
     }
 
     @media (max-width: 700px) {
-      .grid, .about-grid { grid-template-columns: 1fr; }
+      .grid, .about-grid, .skill-groups { grid-template-columns: 1fr;}
       .hero { padding: 70px 0; }
       nav { align-items: flex-start; }
       nav div { gap: 10px; flex-wrap: wrap; }
@@ -252,11 +273,11 @@
   <!-- PROJECTS -->
   <section id="projects">
     <div class="container">
-      <h2>Selected Projects</h2>
+      <h2>Projects</h2>
 
       <p class="section-description">
-        Selected engineering projects covering backend development,
-        artificial intelligence, networking and systems programming.
+      Projects covering backend development, artificial intelligence,
+      networking, systems programming and cybersecurity.
       </p>
 
       <div class="grid">
@@ -387,6 +408,38 @@
             View Repository ↗
           </a>
         </article>
+        
+        <article class="card">
+          <div class="category">Cybersecurity · Academic Project</div>
+          <h3>Phishing &amp; Steganography Lab</h3>
+        
+          <p>
+            An end-to-end educational demonstration, developed
+            collaboratively, of a phishing-based data-exfiltration
+            chain in a controlled two-VM environment.
+        
+            Combines a simulated security-update interface,
+            PNG least-significant-bit steganography and
+            client-server communication.
+        
+            Includes unit, integration, network and end-to-end tests.
+          </p>
+        
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Tkinter</span>
+            <span class="tag">Steganography</span>
+            <span class="tag">Networking</span>
+            <span class="tag">Testing</span>
+          </div>
+        
+          <a class="project-link"
+             href="https://github.com/davidtom1/steganography-project">
+            View Repository ↗
+          </a>
+        </article>
+
 
       </div>
     </div>
@@ -442,30 +495,87 @@
   </section>
 
   <!-- SKILLS -->
-  <section id="skills">
-    <div class="container">
-      <h2>Technical Skills</h2>
+ 
+<section id="skills">
+  <div class="container">
+    <h2>Technical Skills</h2>
 
-      <p class="section-description">
-        Technologies I have worked with through projects and coursework.
-      </p>
+    <p class="section-description">
+      Technologies and engineering concepts I have worked
+      with through projects and coursework.
+    </p>
 
-      <div class="skills">
-        <span class="skill">Java</span>
-        <span class="skill">Python</span>
-        <span class="skill">C</span>
-        <span class="skill">C++</span>
-        <span class="skill">Spring Boot</span>
-        <span class="skill">FastAPI</span>
-        <span class="skill">SQL</span>
-        <span class="skill">PostgreSQL</span>
-        <span class="skill">SQLite</span>
-        <span class="skill">Linux</span>
-        <span class="skill">Docker</span>
-        <span class="skill">Git</span>
+    <div class="skill-groups">
+
+      <div class="skill-group">
+        <h3>Programming Languages</h3>
+        <div class="skills">
+          <span class="skill">Java</span>
+          <span class="skill">Python</span>
+          <span class="skill">C</span>
+          <span class="skill">C++</span>
+        </div>
       </div>
+
+      <div class="skill-group">
+        <h3>Backend &amp; APIs</h3>
+        <div class="skills">
+          <span class="skill">Spring Boot</span>
+          <span class="skill">Spring Security</span>
+          <span class="skill">FastAPI</span>
+          <span class="skill">Flask</span>
+          <span class="skill">REST APIs</span>
+          <span class="skill">JWT</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Databases &amp; Data</h3>
+        <div class="skills">
+          <span class="skill">SQL</span>
+          <span class="skill">PostgreSQL</span>
+          <span class="skill">SQLite</span>
+          <span class="skill">Firebase</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Systems &amp; Networking</h3>
+        <div class="skills">
+          <span class="skill">Linux</span>
+          <span class="skill">Client-Server Architecture</span>
+          <span class="skill">Concurrency</span>
+          <span class="skill">Multithreading</span>
+          <span class="skill">STOMP Protocol</span>
+          <span class="skill">Memory Management</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>AI &amp; LLMs</h3>
+        <div class="skills">
+          <span class="skill">DSPy</span>
+          <span class="skill">LLM Integration</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Tools &amp; Engineering Practices</h3>
+        <div class="skills">
+          <span class="skill">Git</span>
+          <span class="skill">Docker</span>
+          <span class="skill">Automated Testing</span>
+          <span class="skill">Integration Testing</span>
+          <span class="skill">OOP</span>
+          <span class="skill">Design Patterns</span>
+          <span class="skill">Tkinter</span>
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
+
 
 </main>
 
