@@ -1,0 +1,480 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tomer Davidson — Software Engineer focused on backend, AI and systems engineering.">
+  <title>Tomer Davidson | Software Engineer</title>
+
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #142137;
+      --text: #edf3fb;
+      --muted: #a7b5c8;
+      --accent: #83b8ff;
+      --border: #29384d;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.7 system-ui, sans-serif;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+
+    a:hover { text-decoration: underline; }
+
+    .container {
+      width: min(1050px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    nav strong { font-size: 1.1rem; }
+
+    nav div { display: flex; gap: 22px; }
+
+    nav a { color: var(--muted); }
+
+    .hero { padding: 105px 0 85px; }
+
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: .8rem;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 7vw, 5rem);
+      line-height: 1.1;
+      margin: 15px 0;
+      letter-spacing: -2px;
+    }
+
+    .headline {
+      font-size: clamp(1.3rem, 3vw, 1.8rem);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .intro {
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 18px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      margin: 18px 10px 0 0;
+    }
+
+    .button.primary {
+      background: var(--accent);
+      color: #0b1220;
+      border-color: var(--accent);
+      font-weight: 650;
+    }
+
+    section {
+      padding: 55px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+
+    .section-description {
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .card h3 { margin: 0; font-size: 1.2rem; }
+
+    .category {
+      color: var(--accent);
+      font-size: .8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card p, .about-text {
+      color: var(--muted);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 3px 10px;
+      font-size: .78rem;
+      color: #c7d5e7;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-top: 20px;
+      font-weight: 600;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 35px;
+    }
+
+    .fact {
+      padding: 12px 15px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      background: var(--panel);
+    }
+
+    .fact strong {
+      display: block;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 14px;
+    }
+
+    footer {
+      padding: 30px 0;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 700px) {
+      .grid, .about-grid { grid-template-columns: 1fr; }
+      .hero { padding: 70px 0; }
+      nav { align-items: flex-start; }
+      nav div { gap: 10px; flex-wrap: wrap; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <strong>TD / Portfolio</strong>
+      <div>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="https://github.com/davidtom1">GitHub ↗</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- INTRODUCTION -->
+  <div class="container hero">
+    <div class="eyebrow">Software Engineering Portfolio</div>
+
+    <h1>Tomer Davidson</h1>
+
+    <div class="headline">
+      Software Engineer | Backend, AI & Systems
+    </div>
+
+    <p class="intro">
+      I build backend services, networked applications and software
+      systems, with an interest in reliable architecture,
+      infrastructure and practical AI applications.
+    </p>
+
+    <a class="button primary" href="#projects">Explore Projects</a>
+    <a class="button" href="https://github.com/davidtom1">
+      GitHub Profile ↗
+    </a>
+  </div>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <h2>Selected Projects</h2>
+
+      <p class="section-description">
+        Selected engineering projects covering backend development,
+        artificial intelligence, networking and systems programming.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <div class="category">Backend Engineering</div>
+          <h3>IssueFlow</h3>
+
+          <p>
+            A Java backend for project and issue management.
+            Features JWT authentication, role-based authorization,
+            ticket dependencies, workload-based assignment,
+            scheduled priority escalation and audit logging.
+            The repository documents approximately 53 integration tests.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Java 21</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Spring Security</span>
+          </div>
+
+          <a class="project-link"
+             href="https://github.com/davidtom1/issueflow-java">
+            View Repository ↗
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="category">Collaborative AI Project</div>
+          <h3>CourseLLM / CourseWise</h3>
+
+          <p>
+            An AI-assisted educational platform providing personalized
+            learning experiences. My contributions focused on the
+            Python backend and AI pipeline, including IST extraction
+            using FastAPI and DSPy.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">DSPy</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">LLMs</span>
+          </div>
+
+          <a class="project-link"
+             href="https://github.com/davidtom1/CourseLLM-Firebase--miluimnikim">
+            View Implementation ↗
+          </a>
+          <br>
+          <a class="project-link"
+             href="https://github.com/davidtom1/CourseLLM">
+            Original Course Repository ↗
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="category">Networking & Concurrency</div>
+          <h3>STOMP Client-Server System</h3>
+
+          <p>
+            A messaging system implementing the STOMP protocol.
+            The Java server supports Thread-Per-Client and Reactor
+            architectures, while a C++ client handles subscriptions,
+            event publishing and concurrent communication.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">C++</span>
+            <span class="tag">Networking</span>
+            <span class="tag">Concurrency</span>
+          </div>
+
+          <a class="project-link"
+             href="https://github.com/davidtom1/Emergency-Service-Client-Server-System">
+            View Repository ↗
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="category">Systems & C++</div>
+          <h3>SPL-LAND</h3>
+
+          <p>
+            A settlement-planning simulation built around different
+            facility-selection strategies. Demonstrates object-oriented
+            design, polymorphism, Strategy and Command patterns,
+            and manual memory management using the Rule of Five.
+          </p>
+
+          <div class="tags">
+            <span class="tag">C++</span>
+            <span class="tag">OOP</span>
+            <span class="tag">Design Patterns</span>
+            <span class="tag">Memory Management</span>
+          </div>
+
+          <a class="project-link"
+             href="https://github.com/davidtom1/SPL-LAND">
+            View Repository ↗
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="category">Database Engineering</div>
+          <h3>BGU-Mart</h3>
+
+          <p>
+            A Python and SQLite database application for retail
+            inventory, employees, suppliers and branches.
+            Includes database initialization, a DAO layer,
+            repository pattern and inventory activity processing.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">DAO</span>
+            <span class="tag">Persistence</span>
+          </div>
+
+          <a class="project-link"
+             href="https://github.com/davidtom1/BGU-Mart">
+            View Repository ↗
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+
+      <div class="about-grid">
+
+        <p class="about-text">
+          My interests center on backend engineering, systems,
+          infrastructure and artificial intelligence.
+
+          I enjoy understanding how software components work together,
+          from APIs and data models to networking, concurrency
+          and lower-level programming.
+
+          Before focusing on software engineering, I served as an
+          IDF officer, gaining nearly five years of leadership
+          and operational management experience.
+
+          I value maintainable code, thoughtful engineering decisions
+          and the ability to understand and explain the systems I build.
+        </p>
+
+        <div>
+          <div class="fact">
+            <strong>Education</strong>
+            B.Sc. Computer Science & Economics
+          </div>
+
+          <div class="fact">
+            <strong>University</strong>
+            Ben-Gurion University of the Negev
+          </div>
+
+          <div class="fact">
+            <strong>GPA</strong>
+            88
+          </div>
+
+          <div class="fact">
+            <strong>Expected Graduation</strong>
+            2027
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <h2>Technical Skills</h2>
+
+      <p class="section-description">
+        Technologies I have worked with through projects and coursework.
+      </p>
+
+      <div class="skills">
+        <span class="skill">Java</span>
+        <span class="skill">Python</span>
+        <span class="skill">C</span>
+        <span class="skill">C++</span>
+        <span class="skill">Spring Boot</span>
+        <span class="skill">FastAPI</span>
+        <span class="skill">SQL</span>
+        <span class="skill">PostgreSQL</span>
+        <span class="skill">SQLite</span>
+        <span class="skill">Linux</span>
+        <span class="skill">Docker</span>
+        <span class="skill">Git</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Tomer Davidson ·
+    <a href="https://github.com/davidtom1">GitHub</a>
+  </div>
+</footer>
+
+</body>
+</html>
